@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9e5d9">
+  <meta name="description" content="Сечение / 36 — демонстрационный сайт вымышленного бюро дизайна интерьеров. Концепты, портфолио и калькулятор проекта.">
+  <title>Сечение / 36 — дизайн интерьеров • концепт Retovv</title>
+  <link rel="stylesheet" href="interior.css">
+  <script defer src="interior.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">Перейти к содержимому</a>
+  <header class="header" id="top">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" aria-label="Сечение 36, на главную"><span>сечение<span class="slash">/</span>36</span><small>бюро интерьеров</small></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span>Меню</span><i></i><i></i></button>
+      <nav id="main-nav" aria-label="Основное меню">
+        <a href="#projects">Проекты</a><a href="#approach">Подход</a><a href="#estimate">Стоимость</a>
+        <a class="nav-cta" href="#contact">Обсудить проект <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="hero-top"><span class="kicker"><b>01</b> / пространство и человек</span><span class="dimension">[ 36° ]</span></div>
+        <h1 id="hero-title">Жить<br>в своём<br><span class="outline">ритме.</span></h1>
+        <p>Интерьеры, в которых важен не только вид, но и ощущение дома. От идеи до деталей, которые работают каждый день.</p>
+        <a href="#projects" class="hero-link">Смотреть проекты <span aria-hidden="true">↘</span></a>
+      </div>
+      <figure class="hero-image">
+        <img src="interior-35419464.jpg" fetchpriority="high" alt="Светлая минималистичная гостиная с естественным освещением">
+        <figcaption><span>01 — свет / материал / форма</span><span>Фотография для концепта</span></figcaption>
+        <div class="img-note"><span>ПРОСТРАНСТВО.</span><span>ДЛЯ ЖИЗНИ.</span></div>
+      </figure>
+      <div class="hero-bottom"><span>Дизайн жилых и коммерческих пространств</span><span>Планирование<span class="bullet">✳</span>Материалы<span class="bullet">✳</span>Реализация</span></div>
+    </section>
+    <section class="projects wrap" id="projects" aria-labelledby="projects-title">
+      <div class="section-top reveal"><div><p class="kicker"><b>02</b> / избранные концепции</p><h2 id="projects-title">Разные<br><span>характеры.</span></h2></div><p>Четыре истории о форме, тактильности и повседневных сценариях. Иллюстративные концепции, не работы действующего бюро.</p></div>
+      <div class="filter-row">
+        <div class="filters" role="group" aria-label="Фильтр проектов">
+          <button type="button" data-filter="all" aria-pressed="true" class="active">Все</button>
+          <button type="button" data-filter="apartment" aria-pressed="false">Квартиры</button>
+          <button type="button" data-filter="house" aria-pressed="false">Дома</button>
+          <button type="button" data-filter="commercial" aria-pressed="false">Коммерция</button>
+        </div><span class="filter-count" id="case-count" aria-live="polite">04 концепции</span>
+      </div>
+      <div class="case-grid">
+        <article class="case-card" data-category="apartment"><button type="button" class="case-launch" data-case="light" aria-label="Подробнее о концепции Тихий свет"><span class="case-img"><img src="interior-35776702.jpg" loading="lazy" alt="Гостиная с мягким светом, зеленью и спокойной палитрой"><span class="image-index">01</span><span class="case-open">Смотреть концепцию ↗</span></span><span class="case-info"><span><strong>Тихий свет</strong><small>Квартира • минимализм</small></span><span class="case-arrow" aria-hidden="true">↗</span></span></button></article>
+        <article class="case-card" data-category="house"><button type="button" class="case-launch" data-case="wood" aria-label="Подробнее о концепции Дом с теплом"><span class="case-img"><img src="interior-36777971.jpg" loading="lazy" alt="Просторная кухня со светлым деревом и островом"><span class="image-index">02</span><span class="case-open">Смотреть концепцию ↗</span></span><span class="case-info"><span><strong>Дом с теплом</strong><small>Дом • натуральные материалы</small></span><span class="case-arrow" aria-hidden="true">↗</span></span></button></article>
+        <article class="case-card" data-category="commercial"><button type="button" class="case-launch" data-case="coffee" aria-label="Подробнее о концепции Место встречи"><span class="case-img"><img src="interior-31525590.jpg" loading="lazy" alt="Уютное кафе с деревянными стульями, окнами и нейтральными стенами"><span class="image-index">03</span><span class="case-open">Смотреть концепцию ↗</span></span><span class="case-info"><span><strong>Место встречи</strong><small>Кафе • коммерческое пространство</small></span><span class="case-arrow" aria-hidden="true">↗</span></span></button></article>
+        <article class="case-card" data-category="apartment"><button type="button" class="case-launch" data-case="stone" aria-label="Подробнее о концепции Фактура"><span class="case-img"><img src="interior-9056700.jpg" loading="lazy" alt="Каменная чаша и естественная текстура дерева в ванной"><span class="image-index">04</span><span class="case-open">Смотреть концепцию ↗</span></span><span class="case-info"><span><strong>Фактура</strong><small>Квартира • тактильный интерьер</small></span><span class="case-arrow" aria-hidden="true">↗</span></span></button></article>
+      </div>
+    </section>
+    <section id="approach" class="approach" aria-labelledby="approach-title">
+      <div class="wrap approach-grid">
+        <div class="approach-text reveal"><p class="kicker"><b>03</b> / процесс</p><h2 id="approach-title">Ничего<br>лишнего.</h2><p>Хороший проект начинается с вопросов: чем вы живёте, где отдыхаете, что хотите чувствовать дома. Решения строятся вокруг ваших привычек.</p><a class="text-btn" href="#estimate">Выбрать формат <span>↗</span></a></div>
+        <figure class="approach-photo reveal"><img src="interior-29559662.jpg" loading="lazy" alt="Светлая спальня с тёплыми деревянными панелями"><figcaption>Свет, геометрия, тёплая текстура. / Иллюстрация</figcaption></figure>
+      </div>
+      <div class="wrap stages">
+        <article><span>01.</span><h3>Диалог</h3><p>Обсуждаем задачи, ритм жизни и предпочтения.</p></article>
+        <article><span>02.</span><h3>Планировка</h3><p>Ищем пространство для хранения, света и движения.</p></article>
+        <article><span>03.</span><h3>Концепция</h3><p>Собираем цвета, материалы и атмосферу в единое решение.</p></article>
+        <article><span>04.</span><h3>Детали</h3><p>Готовим визуализации и материалы, понятные исполнителям.</p></article>
+      </div>
+    </section>
+    <section class="estimate wrap" id="estimate" aria-labelledby="estimate-title">
+      <div class="section-top reveal"><div><p class="kicker"><b>04</b> / калькулятор</p><h2 id="estimate-title">Сколько стоит<br><span>ваша идея?</span></h2></div><p>Укажите площадь и выберите пакет. Калькулятор покажет пример бюджета на сам дизайн-проект.</p></div>
+      <div class="calculator">
+        <div class="calc-fields">
+          <div class="area-head"><label for="area">Площадь помещения</label><div class="input-shell"><input id="area" type="number" min="20" max="300" step="1" value="65" inputmode="numeric" aria-describedby="area-hint"><span>м²</span></div></div>
+          <input id="area-slider" type="range" min="20" max="300" step="1" value="65" aria-label="Площадь в квадратных метрах">
+          <div id="area-hint" class="range-ends"><span>20 м²</span><span>300 м²</span></div>
+          <fieldset><legend>Формат дизайн-проекта</legend>
+            <label class="pkg"><input type="radio" name="package" value="plan" checked><span class="radio-dot"></span><span><b>Планировка</b><small>Зонирование и план расстановки</small></span><span class="rate">1 200 ₽/м²</span></label>
+            <label class="pkg"><input type="radio" name="package" value="concept"><span class="radio-dot"></span><span><b>Концепция</b><small>Планировка, стиль и визуальная концепция</small></span><span class="rate">2 600 ₽/м²</span></label>
+            <label class="pkg"><input type="radio" name="package" value="complete"><span class="radio-dot"></span><span><b>Полный проект</b><small>Визуализация и рабочая документация</small></span><span class="rate">4 200 ₽/м²</span></label>
+          </fieldset>
+        </div>
+        <aside class="calc-result"><span class="kicker"><b>✳</b> / ориентировочная стоимость</span><div class="est-total" id="total" aria-live="polite">78 000 ₽</div><div class="result-meta" id="result-meta">65 м² × 1 200 ₽</div><p>Пример расчёта. Ремонт, мебель, материалы и сопровождение в сумму не входят. Тарифы условные, показаны для демонстрации интерфейса.</p><a class="result-btn" href="#contact" id="calc-contact">Обсудить проект <span>↗</span></a></aside>
+      </div>
+    </section>
+    <section class="contact" id="contact"><div class="wrap contact-grid">
+      <div><p class="kicker"><b>05</b> / следующий шаг</p><h2>Начнём с<br>разговора<span>.</span></h2><p>Опишите пространство, которое хотите переосмыслить. Это демонстрационная форма, она не отправляет личные данные.</p><span class="signature">Сечение / 36 × Retovv</span></div>
+      <form id="contact-form">
+        <label for="project-type">Тип пространства</label><select id="project-type" required><option value="">Выбрать</option><option>Квартира</option><option>Дом</option><option>Коммерческое пространство</option></select>
+        <label for="description">Расскажите о задаче</label><textarea id="description" rows="4" placeholder="Например, квартира 65 м², хочется больше света и места для хранения" required></textarea>
+        <button type="submit">Посмотреть демо-заявку <span>↗</span></button>
+        <div id="form-message" role="status" hidden></div>
+      </form>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-grid"><div><a class="wordmark" href="#top"><span>сечение<span class="slash">/</span>36</span><small>демонстрация дизайна</small></a><p>Вымышленное бюро · сайт-концепт для портфолио Retovv. Не является предложением услуг действующей организации.</p></div><a class="back-top" href="#top">Наверх ↑</a></div>
+  <details class="credits wrap"><summary>Фотографии и лицензии</summary><p>Фотографии лицензированы по условиям Pexels, иллюстрируют концепции и не являются работами вымышленного бюро. <a href="https://www.pexels.com/license/" rel="noopener noreferrer" target="_blank">Лицензия Pexels</a></p><ul>
+    <li><a href="https://www.pexels.com/photo/35419464/" target="_blank" rel="noopener noreferrer">Peter Vang — гостиная</a></li><li><a href="https://www.pexels.com/photo/35776702/" target="_blank" rel="noopener noreferrer">Lydia Griva — гостиная</a></li><li><a href="https://www.pexels.com/photo/36777971/" target="_blank" rel="noopener noreferrer">Curtis Adams — кухня</a></li><li><a href="https://www.pexels.com/photo/31525590/" target="_blank" rel="noopener noreferrer">Little forest — кафе</a></li><li><a href="https://www.pexels.com/photo/9056700/" target="_blank" rel="noopener noreferrer">Matheus Bertelli — ванная</a></li><li><a href="https://www.pexels.com/photo/29559662/" target="_blank" rel="noopener noreferrer">Juan Tapias — спальня</a></li>
+    </ul><p>Шрифт Manrope, лицензия SIL OFL 1.1.</p></details></footer>
+  <dialog id="case-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-grid"><div class="dialog-img"><img src="" alt="" id="dialog-image"></div><div class="dialog-content"><button type="button" id="close-dialog" aria-label="Закрыть концепцию">×</button><p class="kicker" id="dialog-category"></p><h2 id="dialog-title"></h2><p id="dialog-description"></p><div class="modal-materials" id="dialog-materials"></div><p class="demo-hint">Иллюстративная концепция. Не реализованный проект.</p><a class="dialog-action" href="#estimate" id="dialog-cta">Рассчитать похожую задачу ↗</a></div></div>
+  </dialog>
+</body>
+</html>
