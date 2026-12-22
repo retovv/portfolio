@@ -1,0 +1,17 @@
+const nav=document.getElementById('nav'), menu=document.querySelector('.menu');
+menu.addEventListener('click',()=>{let open=menu.getAttribute('aria-expanded')==='true';menu.setAttribute('aria-expanded',String(!open));menu.setAttribute('aria-label',open?'Открыть меню':'Закрыть меню');nav.classList.toggle('open',!open)});
+nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Открыть меню')}));
+const filters=document.querySelectorAll('.filter button'),tiles=document.querySelectorAll('.tile');
+filters.forEach(b=>b.addEventListener('click',()=>{filters.forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b))});tiles.forEach(x=>x.hidden=b.dataset.filter!=='all'&&x.dataset.category!==b.dataset.filter)}));
+const dialog=document.getElementById('gallery-dialog'),mImg=document.getElementById('modal-img'),mTitle=document.getElementById('modal-title'),mDesc=document.getElementById('modal-desc'),mSelect=document.getElementById('modal-select');let selected=null,focusSource=null;
+tiles.forEach(x=>x.addEventListener('click',()=>{selected=x.dataset;focusSource=x;mImg.src='tattoo-'+selected.image;mImg.alt=x.querySelector('img').alt;mTitle.textContent=selected.title;mDesc.textContent=selected.desc;dialog.showModal()}));
+dialog.querySelector('.close').addEventListener('click',()=>dialog.close());
+dialog.addEventListener('click',e=>{if(e.target===dialog){const b=dialog.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close()}});
+dialog.addEventListener('close',()=>{if(focusSource)focusSource.focus()});
+const service=document.getElementById('service'),style=document.getElementById('style'),idea=document.getElementById('idea'),result=document.getElementById('brief-result'),out=document.getElementById('brief-output');
+function go(serviceName,styleName){if(serviceName)service.value=serviceName;if(styleName)style.value=styleName;result.hidden=true;document.getElementById('consult').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});setTimeout(()=>service.focus({preventScroll:true}),450)}
+mSelect.addEventListener('click',()=>{if(selected){dialog.close();go(selected.service,selected.style)}});
+document.querySelectorAll('.service-select').forEach(b=>b.addEventListener('click',()=>go(b.dataset.service,b.dataset.service==='Пирсинг'?'Пирсинг':null)));
+document.querySelectorAll('.pick-style').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.pick-style').forEach(x=>x.classList.toggle('active',x===b));style.value=b.dataset.style;service.value='Татуировка';result.hidden=true}));
+document.getElementById('brief-form').addEventListener('submit',e=>{e.preventDefault();if(!service.value)return;out.value='Здравствуйте! Хотел(а) бы обсудить '+service.value.toLowerCase()+'.\nСтиль: '+style.value+'.'+(idea.value.trim()?'\nПожелания: '+idea.value.trim():'')+'\nПодскажите, пожалуйста, как можно записаться на консультацию?';result.hidden=false;document.getElementById('copy-status').textContent='Бриф готов. Он не был отправлен.';out.focus()});
+document.getElementById('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(out.value);document.getElementById('copy-status').textContent='Текст скопирован.'}catch{out.focus();out.select();document.getElementById('copy-status').textContent='Выделил текст: скопируй обычным способом.'}});

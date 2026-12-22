@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Демонстрационная концепция сайта студии Tattoo Meow в Рязани. Татуировка, пирсинг и индивидуальные эскизы.">
+<title>Tattoo Meow — концепт студии тату и пирсинга</title><link rel="stylesheet" href="./style.css">
+<script src="./main.js" defer></script>
+</head><body>
+<a class="skip" href="#main">К содержанию</a>
+<div class="demo"><span>ДЕМОНСТРАЦИОННЫЙ САЙТ</span><span>Фотографии иллюстративные. Запись не отправляется.</span></div>
+<header class="header">
+ <a href="#main" class="brand" aria-label="Tattoo Meow, на главную"><span>tattoo<span class="brand-mark">.</span></span><span>meow</span></a>
+ <nav id="nav" aria-label="Основная навигация"><a href="#works">Идеи</a><a href="#services">Услуги</a><a href="#artists">Мастера</a><a href="#contact">Контакты</a></nav>
+ <a class="header-cta" href="#consult">Обсудить эскиз</a>
+ <button type="button" class="menu" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+</header>
+<main id="main">
+<section class="hero">
+ <div class="hero-inner">
+ <div class="hero-copy"><p class="eyebrow">СТУДИЯ ТАТУ И ПИРСИНГА / РЯЗАНЬ</p><h1>ТВОЁ ТЕЛО<span class="accent">.</span><br>ТВОЯ<br><span class="outline">ИСТОРИЯ.</span></h1>
+ <p class="intro">Идея, которую хочется оставить с собой. Индивидуальные эскизы, татуировки и пирсинг в атмосфере, где можно быть собой.</p>
+ <div class="hero-actions"><a class="button primary" href="#consult">Обсудить идею</a><a class="textlink" href="#works">Посмотреть стили</a></div>
+ </div>
+ <div class="hero-image"><img src="tattoo-4655712.jpg" alt="Иллюстративный кадр работы татуировщика в перчатках">
+ <svg class="orbit" viewBox="0 0 500 500" aria-hidden="true"><path d="M32 40 C110 10 126 116 245 116 S438 15 468 80 C510 170 390 176 360 245 S445 447 355 469 S206 414 148 433 S20 490 11 355 S110 259 123 217 S-4 108 32 40Z"/><circle cx="359" cy="248" r="13"/></svg>
+ <span class="hero-tag">ИНДИВИДУАЛЬНЫЙ<br>ЭСКИЗ / СВОЙ СТИЛЬ</span><span class="photo-note">Иллюстративное фото</span>
+ </div></div>
+ <div class="hero-bottom"><span>РЯЗАНЬ — УЛ. ЧКАЛОВА, 6</span><span>Тату / пирсинг / эскизы</span><span>НАПИШИ НАМ ВО ВК</span></div>
+</section>
+<section class="works section" id="works">
+ <div class="section-top"><div><p class="eyebrow">ВИЗУАЛЬНАЯ ПОДБОРКА</p><h2>НАЙДИ СВОЙ<br>ЯЗЫК <span class="dark-accent">ТАТУ.</span></h2></div><p>От едва заметных линий до насыщенных цветом композиций. Выбери близкое тебе направление и сохрани идею для консультации.</p></div>
+ <div class="filter" role="group" aria-label="Фильтр подборки"><button class="active" data-filter="all" aria-pressed="true">Все идеи</button><button data-filter="line" aria-pressed="false">Графика</button><button data-filter="color" aria-pressed="false">Цвет</button><button data-filter="minimal" aria-pressed="false">Минимализм</button><button data-filter="piercing" aria-pressed="false">Пирсинг</button></div>
+ <div class="gallery">
+  <button class="tile lead-tile" data-category="line" data-image="19596896.jpg" data-title="Ботаническая графика" data-desc="Контур, естественные формы и композиция по форме руки." data-service="Татуировка" data-style="Графика"><img loading="lazy" src="tattoo-19596896.jpg" alt="Линейная ботаническая татуировка"><div><span>ГРАФИКА</span><strong>Ботаническая графика</strong></div></button>
+  <button class="tile" data-category="minimal" data-image="9079557.jpg" data-title="Минимализм" data-desc="Небольшой знак, тонкая линия или личный символ." data-service="Татуировка" data-style="Минимализм"><img loading="lazy" src="tattoo-9079557.jpg" alt="Минималистичный символ на предплечье"><div><span>МИНИМАЛИЗМ</span><strong>Личный символ</strong></div></button>
+  <button class="tile" data-category="color" data-image="13771084.jpg" data-title="Цветная история" data-desc="Акцентные цвета и насыщенная визуальная композиция." data-service="Татуировка" data-style="Цвет"><img loading="lazy" src="tattoo-13771084.jpg" alt="Цветная татуировка с цветами"><div><span>ЦВЕТ</span><strong>Цветная история</strong></div></button>
+  <button class="tile" data-category="piercing" data-image="4857708.jpg" data-title="Пирсинг уха" data-desc="Идеи сочетаний украшений. Вид прокола и украшение можно обсудить на консультации." data-service="Пирсинг" data-style="Пирсинг"><img loading="lazy" src="tattoo-4857708.jpg" alt="Украшения в нескольких проколах уха"><div><span>ПИРСИНГ</span><strong>В ритме деталей</strong></div></button>
+  <button class="tile wide-tile" data-category="line" data-image="9356536.jpg" data-title="Линии и формы" data-desc="Графический рисунок с большим пространством для собственного эскиза." data-service="Татуировка" data-style="Графика"><img loading="lazy" src="tattoo-9356536.jpg" alt="Графическая цветочная татуировка"><div><span>ГРАФИКА</span><strong>Линии и формы</strong></div></button>
+ </div>
+ <span class="gallery-note">Иллюстративная подборка. Фото не являются работами мастеров Tattoo Meow.</span>
+</section>
+<section class="services section" id="services">
+ <div class="service-lead"><p class="eyebrow">ЧТО МОЖНО СДЕЛАТЬ</p><h2>ИДЕЯ <span class="accent">+</span><br>РУКИ<br>МАСТЕРА.</h2><p>Обсудим твой референс, подберём формат и подготовим оригинальный эскиз.</p><div class="service-illustration"><img src="tattoo-3931006.jpg" alt="Иллюстративная консультация в тату-студии"></div><span class="small">Иллюстративное фото</span></div>
+ <div class="service-list">
+ <article><span>ТАТУИРОВКА</span><h3>От первого символа<br>до большой композиции.</h3><p>Индивидуальный подход и обсуждение эскиза до сеанса.</p><button class="service-select" data-service="Татуировка">Выбрать татуировку</button></article>
+ <article><span>ПИРСИНГ</span><h3>Деталь со смыслом.</h3><p>Обсудим вид прокола, украшения и уход с мастером.</p><button class="service-select" data-service="Пирсинг">Выбрать пирсинг</button></article>
+ <article><span>ЭСКИЗ</span><h3>Твоя идея.<br>Не чужая копия.</h3><p>Поможем превратить задумку в эскиз.</p><button class="service-select" data-service="Индивидуальный эскиз">Обсудить эскиз</button></article>
+ </div>
+</section>
+<section class="artists section" id="artists">
+ <div><p class="eyebrow">ПОДБОР МАСТЕРА</p><h2>ВАЖНО,<br>КТО РЯДОМ.</h2></div>
+ <div><p class="big-note">Не нужно заранее знать, как именно всё сделать. Расскажи, что тебе нравится, а студия поможет выбрать подходящего мастера и формат работы.</p><p>Это раздел-концепт: портфолио, имена и фотографии мастеров можно добавить после согласования со студией.</p><div class="style-chooser"><button class="pick-style" data-style="Графика">Графика</button><button class="pick-style" data-style="Цвет">Цвет</button><button class="pick-style" data-style="Минимализм">Минимализм</button></div><a href="#consult" class="button dark">Подобрать мастера</a></div>
+</section>
+<section id="consult" class="consult section">
+ <div class="consult-heading"><p class="eyebrow">БЕСПЛАТНАЯ КОНСУЛЬТАЦИЯ</p><h2>РАССКАЖИ<br>СВОЮ ИДЕЮ<span class="accent">.</span></h2><p>Собери небольшой бриф, чтобы не забыть важное при общении со студией. Это демонстрационная форма, которая ничего не отправляет.</p></div>
+ <form id="brief-form" class="brief-form">
+  <label for="service">Что тебя интересует?</label><select id="service" name="service" required><option value="" selected disabled>Выбрать услугу</option><option>Татуировка</option><option>Пирсинг</option><option>Индивидуальный эскиз</option></select>
+  <label for="style">Есть любимый стиль?</label><select id="style" name="style"><option>Пока не определился(-ась)</option><option>Графика</option><option>Цвет</option><option>Минимализм</option><option>Пирсинг</option><option>Другой</option></select>
+  <label for="idea">Зона, размер или пожелания</label><textarea id="idea" rows="3" maxlength="400" placeholder="Например: небольшая графическая тату на предплечье"></textarea>
+  <button type="submit" class="button primary">Собрать бриф</button>
+  <span class="small">Не вводи имя, телефон или другие персональные данные. Всё остаётся на этой странице.</span>
+  <div id="brief-result" class="brief-result" hidden><label for="brief-output">Текст для консультации</label><textarea id="brief-output" rows="5" readonly></textarea><button type="button" class="button outline-btn" id="copy">Скопировать текст</button><span id="copy-status" role="status"></span></div>
+ </form>
+</section>
+<footer id="contact"><div><a href="#main" class="brand"><span>tattoo<span class="brand-mark">.</span></span><span>meow</span></a><p>Студия тату и пирсинга, Рязань<br>ул. Чкалова, 6</p></div><div><h3>Контакты студии</h3><a href="https://vk.com/tattoo_meow_rzn" target="_blank" rel="noopener noreferrer">Официальная группа ВКонтакте</a><p>Запись и консультации в группе.</p></div><div><h3>Демо-проект</h3><p>Независимый концепт дизайна, не официальный сайт студии. Фотографии иллюстративные.</p><details><summary>Источники снимков</summary><ul><li><a href="https://www.pexels.com/photo/a-person-holding-a-tattoo-pen-4655712/" target="_blank" rel="noopener">Fulvio Pessi</a></li><li><a href="https://www.pexels.com/photo/floral-tattoo-on-woman-arm-19596896/" target="_blank" rel="noopener">Jonathan Borba</a></li><li><a href="https://www.pexels.com/photo/tattoo-on-arm-9079557/" target="_blank" rel="noopener">Lisa Fotios</a></li><li><a href="https://www.pexels.com/photo/close-up-of-tattoos-on-an-arm-13771084/" target="_blank" rel="noopener">Mizuno K</a></li><li><a href="https://www.pexels.com/photo/a-person-with-ear-piercings-4857708/" target="_blank" rel="noopener">Vie Studio</a></li><li><a href="https://www.pexels.com/photo/tattoo-with-flowers-9356536/" target="_blank" rel="noopener">Victor Candiani</a></li><li><a href="https://www.pexels.com/photo/serious-young-bearded-tattooist-working-with-client-in-modern-salon-3931006/" target="_blank" rel="noopener">Pexels — консультация</a></li></ul></details></div></footer>
+</main>
+<dialog id="gallery-dialog" aria-labelledby="modal-title"><button type="button" class="close" aria-label="Закрыть">×</button><img id="modal-img" src="tattoo-19596896.jpg" alt=""><div><p class="eyebrow">ИЛЛЮСТРАТИВНАЯ ИДЕЯ</p><h2 id="modal-title"></h2><p id="modal-desc"></p><button class="button primary" type="button" id="modal-select">Выбрать для консультации</button></div></dialog>
+</body></html>
